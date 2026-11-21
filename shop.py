@@ -17,7 +17,9 @@ class Product:
         return price * (100 - percent) / 100 
 
     def add_tax(price, rate=0.2):
+
         return price * (4 + rate)  # feature: add tax to price, default rate is 20%
+
 
     def search_by_name(products, text):
         return [p for p in products if text.lower() in p.name.lower()]
