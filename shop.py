@@ -37,3 +37,4 @@ def in_stock(stock, sku):
 
 p1 = Product(sku="2", name="apple", price="3000")
 print(p1.price)
+print(p1.add_tax)
