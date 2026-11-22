@@ -16,13 +16,23 @@ class Product:
     def apply_discount(price, percent):
         return price * (100 - percent) / 100 
 
-    def add_tax(price, rate=0.2):
 
-        return price * (4 + rate)  # feature: add tax to price, default rate is 20%
-
+    def add_tax(price, rate=0.15):
+        return price * (1 + rate)  # feature: add tax to price, default rate is 20%
 
     def search_by_name(products, text):
         return [p for p in products if text.lower() in p.name.lower()]
 
+def add_tax(price, rate=0.25):
+    return price * (1 + rate)
+
+def apply_coupon(price):
+    return price - 5 
 p1 = Product(sku="2", name="apple", price="3000")
 print(p1.price)
+
+def sort_by_price(products):
+    return sorted(products, key=lambda p: p.price)
+
+def in_stock(stock, sku):
+    return stock.get(sku, 0) > 0

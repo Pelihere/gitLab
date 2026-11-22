@@ -1,26 +1,294 @@
-* 949f44b (HEAD -> main) Add search test
-* 96801f1 Add search by name
-* c8e02ba Add Product model
-* 99d6126 Add README
-* e9416a7 (origin/main, origin/HEAD) Initial commit
+commit 9beaecb554c324077ac515c73b5fe4576c682b4c
+Author: pelihere <mr.peyman.t.1383@gmail.com>
+Date:   Sat Nov 21 18:52:35 2026 +0330
 
-- git add taghirat ra az working directory be stagging area mifrestad va git commit az sttagging area be local repository
-- .env virtual environment mast ke package ha dar an install shodand. har kas ba tavajoh be systemi ke dar bayad khodesh package ha ra nasb konad va anha ziad va hajim hastand baraye hamin nabayad anha ra push konim.
-- git diff taghirat file ha dar working directory ra neshan midahad, ama git diff --staged taghirati ke dar stagging area hast ra neshan midahad
+    changed 1 to 3 in add tax function
 
+commit d5312e277c76b63138231ccc4092d8ca7b9250cc
+Author: pelihere <mr.peyman.t.1383@gmail.com>
+Date:   Fri Nov 20 18:38:16 2026 +0330
 
-On branch main
-Your branch is ahead of 'origin/main' by 5 commits.
-  (use "git push" to publish your local commits)
+    added a new instance of the Product class
 
-Changes not staged for commit:
-  (use "git add <file>..." to update what will be committed)
-  (use "git restore <file>..." to discard changes in working directory)
-        modified:   .gitignore
-        modified:   simpleTest_shop.py
+commit bf466093902ea1468bb3bbe0490af56b3ec1f6f8
+Author: pelihere <mr.peyman.t.1383@gmail.com>
+Date:   Fri Nov 20 18:27:12 2026 +0330
 
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
-        report.txt
+    Revert "name is amend and I change your commit text massege"
+    
+    This reverts commit 532ccd18a8e824d0d78bd3fb963cf4754e20553f.
+    
+    I am just curios about revert command man
 
-no changes added to commit (use "git add" and/or "git commit -a")
+commit 532ccd18a8e824d0d78bd3fb963cf4754e20553f
+Author: pelihere <mr.peyman.t.1383@gmail.com>
+Date:   Fri Nov 20 18:25:25 2026 +0330
+
+    name is amend and I change your commit text massege
+
+commit 243aa184930a130d114b8a39f3f37cfd91d7d086
+Author: pelihere <mr.peyman.t.1383@gmail.com>
+Date:   Fri Nov 20 18:20:47 2026 +0330
+
+    fixed the functions in the main file
+
+commit 0e8436982fa630fe1b91221f916ca96545f75b40
+Author: Pelihere <pelitalebi.1383@gmail.com>
+Date:   Sun Nov 15 11:22:15 2026 +0330
+
+    changed README
+
+commit 72ed88d9cf30e91bb274a72611a79d427d603c7d
+Author: Pelihere <pelitalebi.1383@gmail.com>
+Date:   Sun Nov 15 11:20:25 2026 +0330
+
+    changed README
+
+commit 0a0c96c2cc1d02e38b05a59a99282bc37f4482e0
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 15 11:13:08 2026 +0330
+
+    Document how to run tests
+
+commit 4a936392257450de0dfc6aed7f089a8892a8ec1f
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 15 11:11:31 2026 +0330
+
+    edit readme
+
+commit f48a2e88c374b7254a7859c11256775929380589
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Fri Nov 13 20:24:33 2026 +0330
+
+    small changes on reaadme
+
+commit bebcc3e3af04fabea0c44003ec815dcfb457e67f
+Merge: a3d714e cba2008
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Fri Nov 13 20:02:48 2026 +0330
+
+    Merge branch 'feature/search'
+
+commit cba2008f7aa04a1b3566f71dc3b27503e4475c20
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Fri Nov 13 20:01:28 2026 +0330
+
+    add serach function to the shop
+
+commit a3d714e1a3ffde709e5ac1d4fbd78c31a0777b40
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Fri Nov 13 19:59:38 2026 +0330
+
+    add newline to readme
+
+commit cba8f9557b776a7d54062472fbf8c1b64c75d5c3
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Fri Nov 13 19:48:22 2026 +0330
+
+    latest changes
+
+commit ce600bbb40bced7b3dc22e639ba184258ecb3007
+Merge: 2c0de49 72929b9
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Mon Nov 9 19:29:30 2026 +0330
+
+    Merge branch 'fix/empty-sku'
+
+commit 72929b9c11534633cd7c86946783fc8ef5e3687a
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Mon Nov 9 19:28:43 2026 +0330
+
+    edit product class
+
+commit 2c0de49dca40c925d270992e131129e01ba7ac6d
+Merge: f70aa72 7e906a3
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Mon Nov 9 19:01:26 2026 +0330
+
+    Merge branch 'feature/tax'
+
+commit f70aa729468fb082ec6577ec7e71d7577cd96b9a
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Mon Nov 9 18:58:23 2026 +0330
+
+    Edit README
+
+commit 7e906a37b714c9a2f512b32287bd07100ce0f897
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Mon Nov 9 18:57:40 2026 +0330
+
+    Add tax function
+
+commit d778406f7d191b55ba2f5a8e3334f3c94a25a084
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Mon Nov 9 18:49:24 2026 +0330
+
+    Add apply_discount function
+
+commit d683583aa5d0f19ee064b86e0f568faa660db70a
+Merge: 5307f03 1ef4b5a
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 11:31:14 2026 +0330
+
+    Merge branch 'fix/empty-sku'
+
+commit 1ef4b5a5d68fddf9bcb9c27fdec94d946f4abd49
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 11:29:54 2026 +0330
+
+    Modification on Product class
+
+commit 5307f039ac30c548d43796913597b34f255dcff6
+Merge: 1eaaa24 7e23d05
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 10:47:46 2026 +0330
+
+    Merge branch 'feature/tax'
+
+commit 1eaaa248acd71b9f54679bd5d0e744804aea3a6b
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 10:46:22 2026 +0330
+
+    Add newline to README
+
+commit 7e23d05d1591da1d1da1067e878151f69ca8d7d5
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 10:45:13 2026 +0330
+
+    Add tax function
+
+commit 57cef544ae7b28b076a85e442cd1229fded58e67
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 10:41:01 2026 +0330
+
+    Add discount function
+
+commit 9531dff305c9fdb5719608cde2b3a66825459cf3
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 05:08:01 2026 +0330
+
+    Session_2 working commits
+
+commit a6d0c9e87519d1e1f5eb45a34439766ee34acdc0
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:54:12 2026 +0330
+
+    Revert "Add VAT tax"
+    
+    This reverts commit ab1d299bb14a30c9bcfd35138415361e3dfc0912.
+
+commit ab1d299bb14a30c9bcfd35138415361e3dfc0912
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:53:09 2026 +0330
+
+    Add VAT tax
+
+commit f0fd18a6bde5274f700a6051e4357e7572c7e2e8
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:46:45 2026 +0330
+
+    A
+
+commit 5415646175d323520e74b4c8b9df420fc29aacab
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:44:18 2026 +0330
+
+    A
+
+commit b1638723067c151d7d18351476e5c4f95fcc038d
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:34:55 2026 +0330
+
+    B again
+
+commit c576a3a80f28745d97325206a58619f4e3a15055
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:33:05 2026 +0330
+
+    A
+
+commit 6bffb16d2074fd5e3bc7f71bc6b9bb06c6ddf28c
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:30:46 2026 +0330
+
+    Revert "Add buggy discount"
+    
+    This reverts commit 4bc31427802e5e9a124888ee1ad2085eff66e572.
+
+commit 4bc31427802e5e9a124888ee1ad2085eff66e572
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:29:31 2026 +0330
+
+    Add buggy discount
+
+commit 25e87ea4ebbecebf9077d716ba8006c0ce27a020
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:26:41 2026 +0330
+
+    Add search
+
+commit cbed3f5cbd6c237f4d45914c66c7e418fe99896c
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:18:08 2026 +0330
+
+    Add comments
+
+commit f6d62aabc8a99bb73a271843712e55de56e590f3
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 04:04:50 2026 +0330
+
+    Add note
+
+commit ded04bf93ed4a074d3892565083c7d8b484c7949
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:46:32 2026 +0330
+
+    Add report.txt file
+
+commit 4f695d8fc0a85c6516e1a6c8ee0f37e1e16d1fa5
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:45:51 2026 +0330
+
+    Modify .gitignore for notes.txt
+
+commit d9576ce194e0bc3a0fc41a5ea3b3b5c313eb96de
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:44:59 2026 +0330
+
+    Create a test for total prices function
+
+commit e74254f82395228b750dab06b5b943846cf8d881
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:41:05 2026 +0330
+
+    Add total prices function to shop.py
+
+commit 949f44b1b50d77a895d514753a5b2c2709a0a476
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:21:51 2026 +0330
+
+    Add search test
+
+commit 96801f1df6929e4dee6f0bf9c25ae995a324ff13
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:19:01 2026 +0330
+
+    Add search by name
+
+commit c8e02ba9104146b3013daf227326eb31f0ea90d5
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:15:40 2026 +0330
+
+    Add Product model
+
+commit 99d6126b5c2378200cb832eedd0e60a9a71529f0
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sun Nov 8 00:13:02 2026 +0330
+
+    Add README
+
+commit e9416a76d6ee8a383e4d8710186bbce96370e08a
+Author: Keyvan-af <70849668+Keyvan-af@users.noreply.github.com>
+Date:   Sat Nov 7 23:46:41 2026 +0330
+
+    Initial commit
