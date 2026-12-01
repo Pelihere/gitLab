@@ -49,6 +49,9 @@ class Product:
     def sort_by_price(products):
         return sorted(products, key=lambda p: p.price)
 
+    def in_stock(stock, sku):
+        return stock.get(sku, 0) > 0
+
 
 p1 = Product(sku="2", name="apple", price="3000")
 print(p1.price)
