@@ -24,35 +24,32 @@ class Product:
     def search_by_name(products, text):
         return [p for p in products if text.lower() in p.name.lower()]
 
-def add_tax(price, rate=0.25):
-    return price * (1 + rate)
+    def add_tax(price, rate=0.25):
+        return price * (1 + rate)
 
-def apply_coupon(price):
-<<<<<<< HEAD
-    return price - 5 
-=======
-    return max(price - 5, 0) 
-p1 = Product(sku="2", name="apple", price="3000")
-print(p1.price)
->>>>>>> 60ee26f3a775cd1a1850829beb3cc90ec55a8653
+    def apply_coupon(price):
 
-def sort_by_price(products):
-    return sorted(products, key=lambda p: p.price)
+        return price - 5 
 
-def in_stock(stock, sku):
-    return stock.get(sku, 0) > 0
+    def sort_by_price(products):
+        return sorted(products, key=lambda p: p.price)
 
-<<<<<<< HEAD
+    def in_stock(stock, sku):
+        return stock.get(sku, 0) > 0
+
+    def format_price(price):
+        return f"{price:,} Toman"
+
+    def list_names(products):
+        return [p.name for p in products]
+
+    def count_products(products):
+        return len(products)
+
+    def sort_by_price(products):
+        return sorted(products, key=lambda p: p.price)
+
+
 p1 = Product(sku="2", name="apple", price="3000")
 print(p1.price)
 print(p1.add_tax)
-=======
-def format_price(price):
-    return f"{price:,} Toman"
-
-def list_names(products):
-    return [p.name for p in products]
-
-def count_products(products):
-    return len(products)
->>>>>>> 60ee26f3a775cd1a1850829beb3cc90ec55a8653
